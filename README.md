@@ -10,7 +10,7 @@ MotivOS agents work every repair order under the dealer's rules, then hand the t
 
 | Folder | What it is |
 |---|---|
-| [`website/`](website/) | The photoreal MotivOS landing page: hero film, "Feeds in. Deals out." live system, 8-step walkthrough, staged-data calculator, guardrails, leaders, five layers of protection and the film. Plain HTML/CSS/JS. |
+| [`website/`](website/) | The simplified MotivOS site, in plain sales language. **Home** (`index.html`): the seven-step service-to-sale process, a working operator screen and a "put in your numbers" equity calculator. **Operator console** (`operator/index.html`): today's money board, with equity sliders, follow-up text, booking and marking a car bought. **Film** (`walkthrough/index.html`): the narrated walkthrough with jump-to chapters. Plain HTML/CSS/JS. |
 | [`product-app/`](product-app/) | The MotivOS operator console (Next.js): dashboard, deal panel, data-staging configuration, insights and audit log, running on synthetic demo data. |
 | [`one-pager/`](one-pager/) | One-pager v5 as a [PDF](one-pager/MotivOS-One-Pager-v5.pdf) and a [postable PNG](one-pager/MotivOS-One-Pager-v5.png), plus the HTML source and photography. |
 | [`video/`](video/) | Three films (below). |
@@ -52,7 +52,8 @@ npm run build && npm start
 
 ## Live links
 
-- Interactive walkthrough (current site): https://motivos-interactive.vercel.app/
+- New site (live, organization visibility): https://motivosmodern.pplx.app
+- Interactive walkthrough (original site): https://motivos-interactive.vercel.app/
 - Operator console: https://motivos-interactive.vercel.app/v2
 
 ## Contact
