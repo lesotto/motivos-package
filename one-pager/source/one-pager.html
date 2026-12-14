@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MotivOS · Service Drive to Sales</title>
+<style>
+@font-face{font-family:Geist;src:url(Geist.ttf) format('truetype');font-weight:100 900}
+@page{size:8.5in 11in;margin:0}
+:root{--teal:#14b8a6;--teal-l:#5eead4;--navy:#0B1220;--navy2:#111a2b;--ink:#e8eef6;--mut:#9aa8ba;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:816px;height:1056px;background:var(--navy)}
+body{font-family:Geist,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;overflow:hidden;position:relative}
+.logo{display:flex;align-items:center;gap:8px}
+.mark{width:26px;height:26px;border-radius:8px;background:var(--teal);display:grid;place-items:center}
+.mark i{width:9px;height:9px;border-radius:3px;background:var(--navy)}
+.word{font-weight:700;font-size:19px;letter-spacing:-.025em;color:#fff}.word b{color:var(--teal)}
+
+/* hero */
+.hero{position:relative;height:392px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,rgba(11,18,32,.96) 0%,rgba(11,18,32,.82) 34%,rgba(11,18,32,.2) 62%,rgba(11,18,32,0) 80%),
+ linear-gradient(180deg,rgba(11,18,32,.55) 0%,rgba(11,18,32,0) 22%,rgba(11,18,32,0) 70%,var(--navy) 100%)}
+.hero .in{position:absolute;inset:0;z-index:2;padding:28px 40px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.by{font-size:10px;letter-spacing:.02em;color:var(--mut)}.by b{color:#fff;font-weight:600}
+.kick{margin-top:34px;font-size:11px;font-weight:600;color:var(--teal-l)}
+h1{margin-top:7px;font-size:35px;line-height:1.04;font-weight:700;letter-spacing:-.035em;color:#fff;max-width:390px}
+.lede{margin-top:11px;font-size:12.5px;line-height:1.48;color:#c9d4e2;max-width:360px}
+.stats{position:absolute;z-index:3;left:40px;right:40px;bottom:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:rgba(17,26,43,.72);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:22px;font-weight:700;letter-spacing:-.03em;color:#fff}
+.stat b em{font-style:normal;color:var(--teal-l)}
+.stat span{display:block;margin-top:2px;font-size:10px;line-height:1.35;color:var(--mut)}
+
+/* sms card */
+.sms{position:absolute;z-index:3;right:40px;top:70px;width:236px;background:rgba(250,252,255,.96);border-radius:16px;padding:10px 12px;box-shadow:0 18px 40px rgba(0,0,0,.45);color:#0B1220}
+.sms .h{display:flex;align-items:center;gap:7px;font-size:10px;font-weight:600;color:#5b6b7f;padding-bottom:6px;border-bottom:1px solid #e6ecf3;margin-bottom:4px}
+.sms .h i{width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.bub{font-size:10px;line-height:1.34;padding:6px 9px;border-radius:12px;margin-top:5px;max-width:86%}
+.bub:first-child{margin-top:0}.bub.o{background:#eef2f7;border-bottom-left-radius:4px}
+.bub.y{background:var(--teal);color:#fff;margin-left:auto;border-bottom-right-radius:4px;font-weight:600;width:max-content}
+.sms .lead{margin-top:7px;display:flex;align-items:center;gap:8px;background:#0B1220;color:#fff;border-radius:10px;padding:7px 9px;font-size:10px;font-weight:600}
+.sms .lead span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--teal);font-size:9px;color:var(--navy);font-weight:700}
+
+.sec{padding:0 40px}
+.lab{font-size:10.5px;font-weight:600;color:var(--teal-l);margin-bottom:9px;display:flex;align-items:center;gap:10px}
+.lab:after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.st{background:var(--navy2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.st .ph{height:72px;position:relative;overflow:hidden}
+.st .ph img{width:100%;height:100%;object-fit:cover}
+.st .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,26,43,0) 45%,rgba(17,26,43,.95))}
+.st .n{position:absolute;z-index:2;left:9px;bottom:7px;width:20px;height:20px;border-radius:6px;background:var(--teal);color:var(--navy);font-size:11px;font-weight:700;display:grid;place-items:center}
+.st .tx{padding:7px 10px 10px}
+.st h3{font-size:12px;font-weight:650;color:#fff;letter-spacing:-.01em}
+.st p{margin-top:3px;font-size:9.6px;line-height:1.4;color:var(--mut)}
+
+/* data band */
+.data{margin-top:11px;display:grid;grid-template-columns:1.05fr 2fr;gap:12px;background:linear-gradient(135deg,rgba(20,184,166,.13),rgba(20,184,166,.03));border:1px solid rgba(20,184,166,.28);border-radius:14px;padding:13px 14px}
+.data h2{font-size:17px;line-height:1.15;font-weight:700;letter-spacing:-.02em;color:#fff}
+.data h2 em{font-style:normal;color:var(--teal-l)}
+.data .d p{margin-top:5px;font-size:9.8px;line-height:1.45;color:#b7c4d4}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;align-items:stretch}
+.sg{position:relative;background:rgba(11,18,32,.6);border:1px solid var(--line);border-radius:10px;padding:8px 9px}
+.sg small{font-size:8.6px;font-weight:600;color:var(--mut)}
+.sg b{display:block;margin-top:2px;font-size:11px;color:#fff;font-weight:650}
+.sg span{display:block;margin-top:3px;font-size:9px;line-height:1.35;color:var(--mut)}
+.sg .c{float:right;font-size:8.6px;font-weight:700;color:var(--teal-l)}
+.sg.paid{border-color:rgba(94,234,212,.45)}
+.sg.paid .c{color:#fbbf24}
+
+/* two col */
+.two{margin-top:11px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.role{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:4.5px 0;border-bottom:1px solid var(--line)}
+.role:last-child{border-bottom:0}
+.role b{font-size:12px;font-weight:600;color:#fff}
+.role span{font-size:9.6px;color:var(--mut);white-space:nowrap}
+ul.g{list-style:none}
+ul.g li{position:relative;padding:2px 0 2px 14px;font-size:9.8px;line-height:1.38;color:#c3cfdd}
+ul.g li:before{content:"";position:absolute;left:0;top:6.5px;width:7px;height:7px;border-radius:2px;background:var(--teal)}
+ul.g li b{color:#fff;font-weight:600}
+
+/* cta */
+.cta{position:absolute;left:0;right:0;bottom:0;height:164px;overflow:hidden}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,32,.97) 0%,rgba(11,18,32,.9) 50%,rgba(11,18,32,.55) 100%),linear-gradient(180deg,var(--navy) 0%,rgba(11,18,32,0) 30%)}
+.cta .in{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px 40px 0}
+.cta h2{font-size:19px;font-weight:700;letter-spacing:-.025em;color:#fff}
+.cta .links{margin-top:7px;display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:10.2px}
+.cta .links span{color:var(--mut)}.cta .links a{color:var(--teal-l);text-decoration:none}
+.cta .next{margin-top:7px;font-size:10.5px;color:#c9d4e2;max-width:470px}
+.cta .who{margin-top:7px;font-size:11px;font-weight:600;color:#fff}.cta .who a{color:var(--teal-l);text-decoration:none;font-weight:500}
+.qr{background:#fff;border-radius:12px;padding:9px 9px 6px;text-align:center}
+.qr img{width:86px;height:86px;display:block}
+.qr small{display:block;margin-top:4px;font-size:8.4px;color:#33445a;font-weight:600}
+.foot{position:absolute;z-index:3;left:40px;right:40px;bottom:8px;font-size:7.6px;line-height:1.4;color:#6f7f93}
+</style></head><body>
+
+<section class="hero">
+ <img src="hero.jpg" alt="">
+ <div class="in">
+  <div class="top"><div class="logo"><span class="mark"><i></i></span><span class="word">Motiv<b>OS</b></span></div><div class="by">by <b>FuzeBox AI</b> · fuzebox.ai</div></div>
+  <div class="kick">Service Drive to Sales</div>
+  <h1>Buy more cars from the customers already in your service drive.</h1>
+  <p class="lede">Every repair order is worked automatically. Your team steps in only after the customer has said yes twice, and you pay for valuation data only once they're interested.</p>
+ </div>
+ <div class="sms">
+    <div class="bub o">Would a free estimate on your vehicle be helpful?</div>
+  <div class="bub y">Yes</div>
+  <div class="bub o">Based on mileage and history: $17,200–$20,700. Quick appraisal this week?</div>
+  <div class="bub y">Saturday works</div>
+  <div class="lead"><span>60s</span>Hot lead sent to your salesperson</div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>60<em> sec</em></b><span>from the second yes to your salesperson's phone</span></div>
+  <div class="stat"><b>$0</b><span>data spend until the customer says yes</span></div>
+  <div class="stat"><b>4</b><span>automatic safety stops before any text goes out</span></div>
+  <div class="stat"><b>100<em>%</em></b><span>of decisions on the audit trail</span></div>
+ </div>
+</section>
+
+<div class="sec" style="margin-top:14px">
+ <div class="lab">How it works</div>
+ <div class="steps">
+  <div class="st"><div class="ph"><img src="intake.jpg" alt=""><span class="n">1</span></div><div class="tx"><h3>Every RO worked</h3><p>Set up once with your rules. Each repair order is picked up automatically.</p></div></div>
+  <div class="st"><div class="ph"><img src="vin.jpg" alt=""><span class="n">2</span></div><div class="tx"><h3>Free checks first</h3><p>VIN, recalls, history and local comps build a preliminary value.</p></div></div>
+  <div class="st"><div class="ph"><img src="safety.jpg" alt="" style="object-position:30% 50%"><span class="n">3</span></div><div class="tx"><h3>Safety stops</h3><p>Consent, opt-outs, send hours and recent buyers, every time.</p></div></div>
+  <div class="st"><div class="ph"><img src="yes1.jpg" alt="" style="object-position:40% 40%"><span class="n">4</span></div><div class="tx"><h3>Two-Yes hand-off</h3><p>Yes to a value, yes to a meeting. Salesperson alerted in 60 seconds.</p></div></div>
+  <div class="st"><div class="ph"><img src="deal.jpg" alt="" style="object-position:60% 30%"><span class="n">5</span></div><div class="tx"><h3>Your team closes</h3><p>Payoff and equity in the file. Leadership sees every result.</p></div></div>
+ </div>
+
+ <div class="data">
+  <div class="d"><h2>Data first.<br><em>Pay only for interest.</em></h2><p>Paid KBB and Experian pulls wait for a yes. Free sources do the screening, so most repair orders cost nothing to work.</p></div>
+  <div class="stages">
+   <div class="sg"><span class="c">$0</span><small>Stage 1</small><b>Free screen</b><span>Compliance, VIN decode, open recalls</span></div>
+   <div class="sg"><span class="c">$0</span><small>Stage 2</small><b>Preliminary</b><span>Local comps, store appraisals, service history</span></div>
+   <div class="sg paid"><span class="c">Paid</span><small>Stage 3</small><b>Qualified pull</b><span>After a yes: KBB value, Experian title check</span></div>
+   <div class="sg"><span class="c">Deal</span><small>Stage 4</small><b>Deal-ready</b><span>Payoff, reconditioning, equity</span></div>
+  </div>
+ </div>
+
+ <div class="two">
+  <div>
+   <div class="lab">A win for every leader</div>
+   <div class="role"><b>More gross from your customers</b><span>Dealer Principal / GM</span></div>
+   <div class="role"><b>More repairs and more money</b><span>Fixed Ops</span></div>
+   <div class="role"><b>More used vehicles, value attached</b><span>Used Vehicles</span></div>
+   <div class="role"><b>Private, safe, AI-first</b><span>COO / IT</span></div>
+  </div>
+  <div>
+   <div class="lab">Built to protect your brand</div>
+   <ul class="g">
+    <li><b>Consent first.</b> Texts only 8 AM–9 PM local. STOP honored at once, in English and Spanish.</li>
+    <li><b>Opt-out guardrails.</b> Alert at 5%, automatic pause at 10%. Pilot goal: under 1%.</li>
+    <li><b>People on big calls.</b> Offers of $100K or more, and flagged titles, go to a person first.</li>
+        <li><b>Your data, your cloud.</b> KBB/Cox and Experian through your own licensed access. Nothing trains anyone's AI models.</li>
+   </ul>
+  </div>
+ </div>
+</div>
+
+<section class="cta">
+ <img src="outcome.jpg" alt="">
+ <div class="in">
+  <div>
+   <h2>Watch the walkthrough, then try it yourself.</h2>
+   <div class="links">
+    <span>Interactive walkthrough</span><a href="https://motivos-interactive.vercel.app/">motivos-interactive.vercel.app</a>
+    <span>Operator console</span><a href="https://motivos-interactive.vercel.app/v2">motivos-interactive.vercel.app/v2</a>
+   </div>
+   <p class="next"><b style="color:#fff">Next step:</b> a 30-minute conversation about your rooftops, your systems and the process to automate first.</p>
+   <div class="who">John Dermody · <a href="mailto:John.Dermody@fuzebox.ai">John.Dermody@fuzebox.ai</a> · <a href="https://fuzebox.ai">fuzebox.ai</a></div>
+  </div>
+  <div class="qr"><img src="qr.png" alt="QR code"><small>Scan to watch</small></div>
+ </div>
+ <div class="foot">Photography is illustrative. Demo screens use fictional data; no dealer systems are connected. KPI figures are pilot goals, not guarantees. Valuation and history data require the dealer group's own licensed access. © 2026 FuzeBox AI.</div>
+</section>
+</body></html>

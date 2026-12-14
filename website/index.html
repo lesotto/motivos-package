@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MotivOS · Service Drive to Sales · by FuzeBox AI</title>
+<meta name="description" content="MotivOS works every repair order, under your rules, and hands your team Two-Yes qualified sellers. Free data first, paid data only after a yes, every decision on record.">
+<meta property="og:title" content="MotivOS · Service Drive to Sales">
+<meta property="og:description" content="Every repair order becomes a chance to buy the customer's car. Automated, governed, on record.">
+<meta property="og:image" content="assets/img/drive-poster.jpg">
+<meta name="theme-color" content="#06090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314b8a6'/%3E%3Crect x='11' y='11' width='10' height='10' rx='3' fill='%230B1220'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Geist.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="MotivOS home"><span class="mark"><i></i></span><span class="word">Motiv<b>OS</b></span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#flow">How it works</a><a href="#feeds">Feeds</a><a href="#data">Data</a><a href="#guardrails">Guardrails</a><a href="#film">Film</a>
+  </nav>
+  <a class="btn solid sm" href="mailto:John.Dermody@fuzebox.ai?subject=MotivOS%20walkthrough">Book a walkthrough <span class="arr">→</span></a>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media">
+    <video id="heroVid" class="bgv" autoplay muted loop playsinline preload="auto" poster="assets/img/drive-poster.jpg"><source src="assets/vid/drive.mp4" type="video/mp4"></video>
+  </div>
+  <div class="hero-scrim"></div>
+  <div class="hero-in">
+    <div class="eyebrow rv"><span class="dot"></span>Service Drive to Sales · by FuzeBox AI</div>
+    <h1 class="h1 rv">
+      <span class="ln">Service drive to sales.</span>
+      <span class="ln it">Automated, governed, on record.</span>
+    </h1>
+    <p class="lede rv">MotivOS agents work every repair order under your rules, then hand your team sellers who have said yes twice. Free data does the screening. Paid data waits for interest.</p>
+    <div class="ctas rv">
+      <a class="btn solid" href="#film">Watch the film <span class="arr">▶</span></a>
+      <a class="btn glass" href="https://motivos-interactive.vercel.app/v2" target="_blank" rel="noopener">Operator console <span class="arr">↗</span></a>
+    </div>
+  </div>
+  <div class="hero-stats rv">
+    <div><b>60<small>sec</small></b><span>second yes to salesperson</span></div>
+    <div><b>$0</b><span>data spend before a yes</span></div>
+    <div><b>4</b><span>safety stops before any text</span></div>
+    <div><b>100<small>%</small></b><span>of decisions on record</span></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-label="Connected sources">
+  <div class="mq-track">
+    <span>DMS repair orders</span><i></i><span>NHTSA VIN decode</span><i></i><span>Open recalls</span><i></i><span>Local market comps</span><i></i><span>Store appraisal history</span><i></i><span>KBB / Cox values</span><i></i><span>Experian title history</span><i></i><span>Texting &amp; consent</span><i></i><span>CRM lead write-back</span><i></i><span>Lender payoff</span><i></i>
+    <span>DMS repair orders</span><i></i><span>NHTSA VIN decode</span><i></i><span>Open recalls</span><i></i><span>Local market comps</span><i></i><span>Store appraisal history</span><i></i><span>KBB / Cox values</span><i></i><span>Experian title history</span><i></i><span>Texting &amp; consent</span><i></i><span>CRM lead write-back</span><i></i><span>Lender payoff</span><i></i>
+  </div>
+</div>
+
+<!-- FEEDS (signature) -->
+<section class="feeds" id="feeds">
+  <video class="bgv dim" autoplay muted loop playsinline preload="metadata" poster="assets/img/aerial-poster.jpg"><source src="assets/vid/aerial.mp4" type="video/mp4"></video>
+  <div class="feeds-scrim"></div>
+  <div class="wrap feeds-in">
+    <div class="sec-head rv">
+      <div class="idx">01 — Live system</div>
+      <h2 class="h2">Feeds in. <span class="it">Deals out.</span></h2>
+      <p class="sub">Every source your stores already pay for, plus the free ones they don't use, flowing through one governed engine. Watch a repair order become a hot lead.</p>
+    </div>
+    <div class="net rv">
+      <svg id="netSvg" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+      <div class="net-labels" id="netLabels"></div>
+      <div class="core"><span class="mark big"><i></i></span><b>MotivOS</b><small>rules · agents · audit</small></div>
+    </div>
+    <div class="feed-row rv">
+      <div class="ticker glass-card">
+        <div class="tk-head"><span class="live"></span>Event stream <em>synthetic demo data</em></div>
+        <ol id="ticker"></ol>
+      </div>
+      <div class="counters">
+        <div class="glass-card ctr"><b id="cRO">0</b><span>repair orders worked today</span></div>
+        <div class="glass-card ctr"><b id="cStop">0</b><span>stopped by free checks, $0 spent</span></div>
+        <div class="glass-card ctr"><b id="cLead">0</b><span>two-yes hot leads handed off</span></div>
+        <div class="glass-card ctr"><b id="cSave">$0</b><span>paid data not spent</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="idx">02 — How it works</div>
+      <h2 class="h2">Eight steps. <span class="it">Your people step in at seven.</span></h2>
+    </div>
+    <div class="flow-grid">
+      <div class="stage" aria-hidden="true">
+        <div class="stage-frame" id="stageFrame"></div>
+      </div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- DATA -->
+<section class="data" id="data">
+  <video class="bgv" autoplay muted loop playsinline preload="metadata" poster="assets/img/showroom-poster.jpg"><source src="assets/vid/showroom.mp4" type="video/mp4"></video>
+  <div class="data-scrim"></div>
+  <div class="wrap data-in">
+    <div class="sec-head rv">
+      <div class="idx">03 — Staged data</div>
+      <h2 class="h2">Data first. <span class="it">Pay only for interest.</span></h2>
+      <p class="sub">Free sources build a preliminary value. KBB and Experian run only after the customer says yes. Payoff and equity arrive when the deal does.</p>
+    </div>
+    <div class="stages rv">
+      <div class="sg glass-card"><div class="sg-top"><small>Stage 1</small><em>$0</em></div><b>Free screen</b><p>Consent, opt-outs, VIN decode, open recalls, odometer consistency.</p></div>
+      <div class="sg glass-card"><div class="sg-top"><small>Stage 2</small><em>$0</em></div><b>Preliminary value</b><p>Local listing comps, your store's appraisals, a depreciation model, blended into a range.</p></div>
+      <div class="sg glass-card hot"><div class="sg-top"><small>Stage 3 · after yes</small><em>Paid</em></div><b>Qualified pull</b><p>KBB value range and Experian title and odometer checks, through your own licenses.</p></div>
+      <div class="sg glass-card"><div class="sg-top"><small>Stage 4</small><em>Deal</em></div><b>Deal-ready</b><p>Customer-authorized payoff, reconditioning and equity, straight to sales.</p></div>
+    </div>
+    <div class="calc glass-card rv" id="calc">
+      <div class="calc-l">
+        <h3>What staging saves</h3>
+        <label>Repair orders a month <output id="oRO">4,000</output><input type="range" id="iRO" min="500" max="20000" step="500" value="4000"></label>
+        <label>Reply rate on first text <output id="oRep">12%</output><input type="range" id="iRep" min="2" max="40" step="1" value="12"></label>
+        <p class="fine">Assumes 45% of repair orders pass free checks and placeholder rates of $1 KBB and $2 Experian per VIN. Enter your contracted rates in the operator console.</p>
+      </div>
+      <div class="calc-r">
+        <div class="cmp"><span>Pull at arrival</span><b id="oA">$12,000</b><code id="fA">4,000 × $3.00</code></div>
+        <div class="cmp"><span>Staged</span><b id="oS">$648</b><code id="fS">4,000 × 45% × 12% × $3.00</code></div>
+        <div class="cmp save"><span>Saved every month</span><b id="oD">$11,352</b><code id="fD">95% less paid data</code></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARDRAILS -->
+<section class="guard" id="guardrails">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="idx">04 — Guardrails, stated plainly</div>
+      <h2 class="h2">Every step runs <span class="it">under your rules.</span></h2>
+    </div>
+    <div class="g4">
+      <div class="gcard rv"><b>API</b><p>KBB/Cox values and Experian history come through API integrations, using your group's licensed access.</p><small>Final number confirmed at an in-person appraisal.</small></div>
+      <div class="gcard rv"><b>Consent</b><p>Texting consent and opt-outs are checked before the AI writes a word. STOP is honored at once, in English and Spanish.</p><small>Built with the FTC Safeguards Rule and TCPA texting rules in mind.</small></div>
+      <div class="gcard rv"><b>5% / 10%</b><p>Brand protection: an alert at a 5% opt-out rate, an automatic pause at 10%.</p><small>Pilot goal: under 1% customer opt-out.</small></div>
+      <div class="gcard rv"><b>$100K+</b><p>High-value offers and flagged titles go to a person. Sensitive steps wait for approval.</p><small>Every action lands on a tamper-evident audit trail.</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERS -->
+<section class="leaders">
+  <div class="lead-media rv"><img src="assets/img/outcome.webp" alt="A general manager looks out over a full dealership lot at sunrise" loading="lazy"></div>
+  <div class="lead-copy">
+    <div class="idx rv">05 — What it means for you</div>
+    <h2 class="h2 rv">One platform. <span class="it">A clear win for each leader.</span></h2>
+    <ul class="roles">
+      <li class="rv"><span>Dealer Principal / CEO</span><p>More gross from the customers and data you already have, without adding headcount.</p></li>
+      <li class="rv"><span>COO</span><p>One platform and one rulebook across every store, instead of another point solution.</p></li>
+      <li class="rv"><span>VP of Used Vehicles</span><p>A steady flow of vehicles from your own customers, with a value range attached.</p></li>
+      <li class="rv"><span>Fixed Ops / Service</span><p>More from every repair order, no extra work for advisors and no pestered customers.</p></li>
+      <li class="rv"><span>CIO / CTO / Head of AI</span><p>Your own private environment. You approve every permission, and every action is audited.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- LAYERS -->
+<section class="layers">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="idx">06 — Your data stays yours</div>
+      <h2 class="h2">Five layers of <span class="it">protection and control.</span></h2>
+    </div>
+    <ol class="lyr">
+      <li class="rv"><em>01</em><b>A cloud account per customer</b><p>Its own network, database, encryption key and secrets vault. Nothing pooled.</p></li>
+      <li class="rv"><em>02</em><b>AI inside the account</b><p>Models on Amazon Bedrock in US regions. Prompts never train anyone's models.</p></li>
+      <li class="rv"><em>03</em><b>One guarded door</b><p>The connector gateway checks every call, holds the credentials and logs it.</p></li>
+      <li class="rv"><em>04</em><b>Rules, review, record</b><p>Consent and opt-outs checked before the AI; people review; a tamper-evident audit trail.</p></li>
+      <li class="rv"><em>05</em><b>Licensed one at a time</b><p>Signed, versioned solutions. Your admin approves every permission.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FILM + CTA -->
+<section class="film" id="film">
+  <div class="wrap">
+    <div class="film-frame rv">
+      <video id="filmVid" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero.webp"><source src="assets/vid/walkthrough.mp4" type="video/mp4"></video>
+      <button class="sound" id="sound" aria-label="Turn sound on"><span id="soundTxt">Sound on</span></button>
+    </div>
+    <div class="cta-row">
+      <div class="rv">
+        <div class="idx">Next step</div>
+        <h2 class="h2">See it on <span class="it">your stores.</span></h2>
+        <p class="sub">A 30-minute conversation: your rooftops and systems, the process to automate first, and Service to Sales from first sign-in to the first lead in your review queue.</p>
+      </div>
+      <div class="cta-side rv">
+        <a class="btn solid lg" href="mailto:John.Dermody@fuzebox.ai?subject=MotivOS%20walkthrough">Reach out to John Dermody <span class="arr">→</span></a>
+        <a class="btn glass" href="https://motivos-interactive.vercel.app/" target="_blank" rel="noopener">Interactive walkthrough <span class="arr">↗</span></a>
+        <p class="who">John Dermody · FuzeBox AI · <a href="mailto:John.Dermody@fuzebox.ai">John.Dermody@fuzebox.ai</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="terminal" aria-hidden="true">Motiv<b>OS</b></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Photography and footage are illustrative. Screens and event streams use synthetic demo data; every customer, vehicle and number shown is fictional. Metrics marked as goals are pilot goals, not guarantees. Security features describe the platform's design, not a certification. Valuation and history data require the dealer group's own licensed API access.</p>
+    <p>© 2026 FuzeBox AI · <a href="https://fuzebox.ai">fuzebox.ai</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
