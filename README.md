@@ -20,7 +20,7 @@ MotivOS agents work every repair order under the dealer's rules, then hand the t
 | File | Length | What it shows |
 |---|---|---|
 | [`MotivOS-Narrated-Walkthrough-v5.mp4`](video/MotivOS-Narrated-Walkthrough-v5.mp4) | 1:25 | Narrated photoreal walkthrough of the product flow, ending with the John Dermody call to action |
-| [`MotivOS-Website-Tour.mp4`](video/MotivOS-Website-Tour.mp4) | 0:58 | Animated tour of the new website: moving footage, data feeds, steps and calculator |
+| [`MotivOS-Website-Tour.mp4`](video/MotivOS-Website-Tour.mp4) | 2:04 | Tour of the simplified site: the sales process, the operator screen, the equity calculator, the operator console and the film page with chapters |
 | [`MotivOS-Interactive-Animated-Walkthrough.mp4`](video/MotivOS-Interactive-Animated-Walkthrough.mp4) | 1:04 | The animated 8-step walkthrough from the interactive site |
 
 ![Website live system](docs/website-feeds.jpg)
